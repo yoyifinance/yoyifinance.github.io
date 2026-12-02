@@ -1,5 +1,165 @@
 [
  {
+  "date": "2026-12-02",
+  "weekday": "三",
+  "region": "台灣",
+  "title": "盤中零股新制 12/7 上路 9 點和整股同步開盤",
+  "one": "臺灣證券交易所盤中零股新制 12/7（一）上路，委託時間由 9:00 提前到 8:30、第一次撮合由 9:10 提前到 9:00，與整股同步開盤；8:30–9:00 每 5 秒揭示試算成交價、量與最佳五檔，並新增「暫緩開盤」機制。",
+  "image": "images/news/2026-12-02.jpg",
+  "sources": [
+   {
+    "name": "經濟日報",
+    "url": "https://money.udn.com/money/story/5607/9704692"
+   },
+   {
+    "name": "經濟日報（壓力測試）",
+    "url": "https://money.udn.com/money/story/5607/9704423"
+   },
+   {
+    "name": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261201701009-430201"
+   },
+   {
+    "name": "世界日報",
+    "url": "https://www.worldjournal.com/wj/story/121221/9705792"
+   },
+   {
+    "name": "金管會",
+    "url": "https://www.fsc.gov.tw/ch/home.jsp?id=839&parentpath=0%2C7"
+   },
+   {
+    "name": "臺灣證券交易所",
+    "url": "https://www.twse.com.tw/market_insights/zh/detail/8a8216d6933460a401936c53f6d9018e"
+   }
+  ],
+  "cta": {
+   "type": "booking",
+   "title": "零股新制上路，你的小額計畫排好了嗎？",
+   "text": "新制改的是交易時間，不改股票本身的風險。想先把每月可運用的錢、緊急預備金排清楚，預約 1 對 1 財務諮詢一起看看。"
+  }
+ },
+ {
+  "date": "2026-12-01",
+  "weekday": "二",
+  "region": "全球",
+  "title": "特斯拉（Tesla）與 SpaceX 合併傳近一步 兩股同漲逾 3%",
+  "one": "據《華爾街日報》11/29 報導，馬斯克旗下的 SpaceX 與特斯拉正洽談全股票合併，最快年底前或不久後達成協議；兩家市值合計約 3.4 兆美元，若成真將是史上最大併購案，11/30 美股特斯拉收漲 3.43%、SpaceX 收漲 3.24%。",
+  "image": "images/news/2026-12-01.jpg",
+  "sources": [
+   {
+    "name": "中央社（Yahoo 奇摩股市）",
+    "url": "https://tw.stock.yahoo.com/news/%E5%8F%B2%E4%B8%8A%E8%A6%8F%E6%A8%A1%E6%9C%80%E5%A4%A7%E5%90%88%E4%BD%B5%E6%A1%88-spacex%E8%88%87%E7%89%B9%E6%96%AF%E6%8B%89%E5%82%B3%E6%9C%89%E6%9C%9B%E5%B9%B4%E5%BA%95%E5%89%8D%E9%81%94%E5%8D%94%E8%AD%B0-105205480.html"
+   },
+   {
+    "name": "鉅亨網",
+    "url": "https://news.cnyes.com/news/id/6676276"
+   },
+   {
+    "name": "Business Insider Taiwan",
+    "url": "https://www.businessinsider.tw/article/10455"
+   },
+   {
+    "name": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261125700143-439901"
+   },
+   {
+    "name": "鏈新聞",
+    "url": "https://abmedia.io/spacex-tesla-merger-exchange-ratio-20-premium"
+   },
+   {
+    "name": "Cointelegraph",
+    "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj"
+   }
+  ],
+  "cta": {
+   "type": "line",
+   "title": "史上最大併購傳聞，你看懂了嗎？",
+   "text": "合併還沒定案，換股比例、股東同意、監管審查都還有變數。加入 YOYI LINE 社群，每天一則財經新聞白話整理，看懂新聞再做決定。"
+  }
+ },
+ {
+  "date": "2026-11-30",
+  "weekday": "一",
+  "region": "台灣",
+  "title": "外資 11 月賣超台股 1.12 兆元 創單月最大紀錄",
+  "one": "據證交所統計，外資 11 月（截至 11/27）賣超台股約 1.12 兆元，超過 10 月的 9,943 億元，再創單月最大賣超紀錄；今年累計賣超近 3.5 兆元，遠超 2022 年約 1.2 兆元，加權指數 11 月至 11/27 下跌約 13%，收 39,308 點。",
+  "image": "images/news/2026-11-30.jpg",
+  "sources": [
+   {
+    "name": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261130700050-430201"
+   },
+   {
+    "name": "經濟日報",
+    "url": "https://udn.com/news/story/7251/9908664"
+   },
+   {
+    "name": "Yahoo 新聞",
+    "url": "https://tw.news.yahoo.com/11%E6%9C%88%E5%A4%96%E8%B3%87%E8%B3%A3%E7%A0%B4%E5%85%86-ai%E4%BC%B0%E5%80%BC%E5%82%B7%E5%8F%B0%E8%82%A1-201000509.html"
+   },
+   {
+    "name": "Baker McKenzie",
+    "url": "https://globalimportblog.bakermckenzie.com/2026/11/25/us-ustr-proposes-section-301-tariffs-on-14-economies-over-structural-excess-capacity/"
+   },
+   {
+    "name": "KPMG",
+    "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/11/tnf-ustr-findings-and-proposed-section-301-tariffs-on-14-economies-relating-to-structural-excess-capacity-and-production-in-manufacturing-sectors.html"
+   },
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/ahel/202611285001.aspx"
+   }
+  ],
+  "cta": {
+   "type": "booking",
+   "title": "外資一個月賣超上兆，你的計畫穩嗎？",
+   "text": "市場波動大的時候，更適合回頭檢查自己的資產配置與用錢時間表。預約 1 對 1 財務諮詢，一起把現金流和緊急預備金排清楚。"
+  }
+ },
+ {
+  "date": "2026-11-27",
+  "weekday": "五",
+  "region": "全球",
+  "title": "美國黑色星期五登場 Adobe 估線上消費 129 億美元",
+  "one": "軟體公司 Adobe 預估今年美國黑色星期五（11/27）線上消費 129 億美元、年增 9.2%，11/1～11/22 美國人已在網路上花掉約 825 億美元、年增 9.1%；美國零售業聯合會（NRF）也預估 11～12 月假期季零售銷售 1.013 兆美元，首度突破 1 兆美元。",
+  "image": "images/news/2026-11-27.jpg",
+  "sources": [
+   {
+    "name": "世界日報",
+    "url": "https://www.worldjournal.com/wj/story/121172/9901095"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://x.com/Benzinga/status/2125229952706744325"
+   },
+   {
+    "name": "Retail TouchPoints",
+    "url": "https://www.retailtouchpoints.com/news/adobe-forecasts-record-275-1-billion-in-u-s-holiday-online-sales/621583/"
+   },
+   {
+    "name": "JCK",
+    "url": "https://www.jckonline.com/editorial-article/nrf-holiday-shoppers-2026/"
+   },
+   {
+    "name": "NRF",
+    "url": "https://nrf.com/research-insights/holiday-data-and-trends/winter-holidays"
+   },
+   {
+    "name": "鉅亨網",
+    "url": "https://news.cnyes.com/news/id/6671729"
+   },
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/afe/202611250272.aspx"
+   }
+  ],
+  "cta": {
+   "type": "line",
+   "title": "黑五折扣多，你會先換算台幣嗎？",
+   "text": "新台幣最近走弱，同樣的美元價換成台幣會變貴。加入 YOYI LINE 社群，每天一則財經新聞白話整理，跨境消費前先看懂匯率。"
+  }
+ },
+ {
   "date": "2026-11-26",
   "weekday": "四",
   "region": "台灣",
