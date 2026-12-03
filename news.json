@@ -1,5 +1,60 @@
 [
  {
+  "date": "2026-12-03",
+  "weekday": "四",
+  "region": "全球",
+  "title": "輝達（NVIDIA）黃仁勳國會作證 承認部分晶片流入中國",
+  "one": "輝達執行長黃仁勳美東時間 12/1 在美國眾議院接受近 12 小時閉門訊問，據外交委員會民主黨首席議員米克斯（Gregory Meeks）聲明，他在宣誓下承認部分輝達晶片曾被轉運進中國，與過去的否認不同；輝達表示遵守出口管制，美國時間 12/3 他還要到參議院公開作證。",
+  "image": "images/news/2026-12-03.jpg",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-chips-china-testimony.html"
+   },
+   {
+    "name": "CNBC（司法部長）",
+    "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html"
+   },
+   {
+    "name": "眾院外交委員會民主黨",
+    "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-on-transcribed-interview-with-nvidia-ceo-jensen-huang/"
+   },
+   {
+    "name": "Fortune",
+    "url": "https://fortune.com/2026/12/02/government-warn-nvidia-jensen-huang-hearings-testimony-congress/"
+   },
+   {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings"
+   },
+   {
+    "name": "Rappler",
+    "url": "https://www.rappler.com/technology/nvidia-top-lawyer-contradicts-ceo-huang-us-lawmakers/"
+   },
+   {
+    "name": "經濟日報",
+    "url": "https://money.udn.com/money/story/5599/9915391"
+   },
+   {
+    "name": "ETtoday",
+    "url": "https://www.ettoday.net/news/20261202/3282332.htm"
+   },
+   {
+    "name": "鉅亨網",
+    "url": "https://news.cnyes.com/news/id/6678788"
+   },
+   {
+    "name": "民視",
+    "url": "https://www.ftvnews.com.tw/news/detail/2026C03W0185"
+   }
+  ],
+  "cta": {
+   "type": "line",
+   "title": "同一則新聞，你看的是哪一方說法？",
+   "text": "科技新聞常同時有議員、公司、官方好幾種說法。加入 LINE 社群，每天一則白話整理，幫你分清楚事實和轉述，不用自己追好幾家媒體。"
+  }
+ },
+ {
   "date": "2026-12-02",
   "weekday": "三",
   "region": "台灣",
