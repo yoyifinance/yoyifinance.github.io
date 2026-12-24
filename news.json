@@ -1,5 +1,274 @@
 [
  {
+  "date": "2026-12-24",
+  "weekday": "四",
+  "region": "台灣",
+  "title": "普發現金 1 萬元 最快明年 1/26 入帳",
+  "one": "財政部 12 月 23 日說明普發現金 1 萬元的規劃時程：2027 年 1 月 20 日起分流預先登記，1 月 26 日首批入帳，ATM 領現預計 2 月 15 日、郵局領現 2 月 22 日開放，8 月 31 日截止；財政部長莊翠雲估計近 6 成民眾可在農曆年前領到。",
+  "image": "images/news/2026-12-24.jpg",
+  "sources": [
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/afe/202612230074.aspx"
+   },
+   {
+    "name": "經濟日報",
+    "url": "https://money.udn.com/money/story/7307/9959000"
+   },
+   {
+    "name": "自由財經",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5681920"
+   },
+   {
+    "name": "鉅亨網",
+    "url": "https://news.cnyes.com/news/id/6702567"
+   },
+   {
+    "name": "中時新聞網",
+    "url": "https://www.chinatimes.com/realtimenews/20261224002150-260405"
+   },
+   {
+    "name": "自由時報（防詐）",
+    "url": "https://news.ltn.com.tw/news/society/breakingnews/5678501"
+   }
+  ],
+  "cta": {
+   "type": "booking",
+   "title": "一萬元入帳前，你想好怎麼用了嗎？",
+   "text": "多一筆錢，正好回頭看看緊急預備金夠不夠、每月收支平不平衡。預約 1 對 1 財務諮詢，一起把現金流和用錢順序排清楚。"
+  }
+ },
+ {
+  "date": "2026-12-23",
+  "weekday": "三",
+  "region": "全球",
+  "title": "輝達（NVIDIA）遭標普降評 費半重挫 4.57%",
+  "one": "信用評等機構標普全球評級（S&P Global Ratings）美國時間 12/22 把輝達的長期信用評等從 AA 調降一級到 AA-，展望「負向」，理由是高層監督、內部控制與風險管理有缺失；輝達當天收 134.93 美元、跌 4.60%，費城半導體指數跌 4.57%。",
+  "image": "images/news/2026-12-23.jpg",
+  "sources": [
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html"
+   },
+   {
+    "name": "路透（Investing.com 轉載）",
+    "url": "https://www.investing.com/news/stock-market-news/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-5100827"
+   },
+   {
+    "name": "經濟日報",
+    "url": "https://money.udn.com/money/story/123398/9956721"
+   },
+   {
+    "name": "自由財經",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5680946"
+   },
+   {
+    "name": "風傳媒",
+    "url": "https://www.storm.mg/article/11193612"
+   },
+   {
+    "name": "自由財經（輝達 10-Q 與台灣）",
+    "url": "https://ec.ltn.com.tw/article/breakingnews/5668627"
+   }
+  ],
+  "cta": {
+   "type": "line",
+   "title": "信用評等被調降，代表什麼？",
+   "text": "評等調降不等於公司出現財務危機，背後的理由更值得看懂。加入 YOYI LINE 社群，每天一則財經新聞白話整理，幫你分清楚事實和市場情緒。"
+  }
+ },
+ {
+  "date": "2026-12-22",
+  "weekday": "二",
+  "region": "台灣",
+  "title": "贈與稅、遺產稅免稅額元旦調高 贈與每年 273 萬元",
+  "one": "財政部公告，2027 年 1 月 1 日起，贈與稅免稅額由每人每年 244 萬元調高至 273 萬元，遺產稅免稅額由 1,333 萬元調高至 1,492 萬元；各項扣除額與課稅級距不變。",
+  "image": "images/news/2026-12-22.jpg",
+  "sources": [
+   {
+    "name": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261201702229-430503"
+   },
+   {
+    "name": "聯合新聞網",
+    "url": "https://udn.com/news/story/7243/9913578"
+   },
+   {
+    "name": "聯合新聞網（採曆年制）",
+    "url": "https://udn.com/news/story/7243/9852928"
+   },
+   {
+    "name": "中時新聞網",
+    "url": "https://www.chinatimes.com/realtimenews/20261207001783-260402"
+   },
+   {
+    "name": "經濟日報",
+    "url": "https://money.udn.com/money/story/6710/8954699"
+   }
+  ],
+  "cta": {
+   "type": "booking",
+   "title": "想幫家人準備，你算過額度嗎？",
+   "text": "贈與稅看的是「送的人」全年合計，今年和明年的額度也分開計算。預約 1 對 1 財務諮詢，一起盤點家庭的用錢計畫與時間表。"
+  }
+ },
+ {
+  "date": "2026-12-21",
+  "weekday": "一",
+  "region": "全球",
+  "title": "Anthropic 今納入那斯達克 100 CoreWeave 等 5 檔剔除",
+  "one": "那斯達克 100 指數年度調整美東 12/21 開盤前生效，AI 公司 Anthropic 等 5 家納入、AI 雲端業者 CoreWeave 等 5 家剔除；Anthropic 11/19 才以每股 83 美元上市、募資約 813 億美元創 IPO 紀錄，約 1 個月就進入指數。",
+  "image": "images/news/2026-12-21.jpg",
+  "sources": [
+   {
+    "name": "Nasdaq",
+    "url": "https://www.nasdaq.com/press-release/nasdaq-announces-annual-reconstitution-nasdaq-100-indexr-2026-12-12"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/11/18/anthropic-ipo-ai-offering-price.html"
+   },
+   {
+    "name": "科技新報",
+    "url": "https://finance.technews.tw/2026/12/14/nasdaq-100-rebalance-adds-anthropic-and-drops-coreweave/"
+   },
+   {
+    "name": "The Next Web",
+    "url": "https://thenextweb.com/news/anthropic-to-join-nasdaq-100-as-coreweave-drops-out-in-annual-reshuffle"
+   },
+   {
+    "name": "24/7 Wall St.",
+    "url": "https://247wallst.com/investing/2026/12/12/coreweave-stock-gets-kicked-out-of-the-nasdaq-100-just-six-months-after-joining/"
+   }
+  ],
+  "cta": {
+   "type": "line",
+   "title": "指數換成分股，你看懂了嗎？",
+   "text": "指數名單會定期調整，有公司進來也有公司離開。加入 YOYI LINE 社群，每天一則財經新聞白話整理，看懂規則怎麼運作、新聞在說什麼。"
+  }
+ },
+ {
+  "date": "2026-12-18",
+  "weekday": "五",
+  "region": "台灣",
+  "title": "央行升息半碼 同步取消第 2 戶房貸成數上限",
+  "one": "央行 12/17 理監事會一致決議升息半碼，重貼現率由 2% 升至 2.125%、18 年新高，終結利率連 10 次不動；同時取消自然人第 2 戶房貸成數上限，第 3 戶以上、高價住宅貸款上限由 3 成提高到 4 成，12/18 起實施；以千萬房貸、30 年試算，每月約多繳 644～653 元。",
+  "image": "images/news/2026-12-18.jpg",
+  "sources": [
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/afe/202612170233.aspx"
+   },
+   {
+    "name": "中央社（楊金龍記者會）",
+    "url": "https://www.cna.com.tw/news/afe/202612170338.aspx"
+   },
+   {
+    "name": "聯合新聞網",
+    "url": "https://udn.com/news/story/7239/9946570"
+   },
+   {
+    "name": "聯合新聞網（新青安）",
+    "url": "https://udn.com/news/story/7239/9947002"
+   },
+   {
+    "name": "聯合新聞網（新台幣）",
+    "url": "https://udn.com/news/story/7239/9947686"
+   },
+   {
+    "name": "今周刊",
+    "url": "https://www.businesstoday.com.tw/article/category/183017/post/202612170041/"
+   },
+   {
+    "name": "數位時代",
+    "url": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+   }
+  ],
+  "cta": {
+   "type": "house",
+   "title": "升息半碼，你的月付會變多少？",
+   "text": "房貸利率變動，會直接反映在每月現金流。用試算工具看看自己的房貸與現金流，了解月付增加時的負擔，再安排家裡的用錢計畫。"
+  }
+ },
+ {
+  "date": "2026-12-17",
+  "weekday": "四",
+  "region": "台灣",
+  "title": "2027 元旦新制一次看 薪水、產假、報稅都有變",
+  "one": "2027 年 1 月 1 日起最低月薪由 29,500 元調到 30,900 元（時薪 196 → 205 元），勞退提繳級距同步調整、約 135 萬名勞工受惠；產假由 8 週延長為 14 週、新增 60 日育兒假，失業給付等待期由 14 天縮短為 7 天；明年 5 月報稅，單身上班族年薪約 46.4 萬元以下免繳所得稅。",
+  "image": "images/news/2026-12-17.jpg",
+  "sources": [
+   {
+    "name": "工商時報",
+    "url": "https://www.ctee.com.tw/news/20261210700973-430104"
+   },
+   {
+    "name": "工商時報（育兒新制）",
+    "url": "https://www.ctee.com.tw/news/20261114700066-430104"
+   },
+   {
+    "name": "經理人",
+    "url": "https://www.managertoday.com.tw/articles/view/73554"
+   },
+   {
+    "name": "商業周刊",
+    "url": "https://www.businessweekly.com.tw/focus/blog/3023589"
+   },
+   {
+    "name": "商業周刊（報稅）",
+    "url": "https://www.businessweekly.com.tw/business/blog/3023713"
+   },
+   {
+    "name": "聯合報",
+    "url": "https://udn.com/news/story/7238/9899489"
+   },
+   {
+    "name": "TVBS",
+    "url": "https://news.tvbs.com.tw/life/4055362"
+   }
+  ],
+  "cta": {
+   "type": "booking",
+   "title": "新制上路，你的薪資單看懂了嗎？",
+   "text": "最低工資、勞退提繳、育兒假和報稅門檻同時變動，每個家庭受影響的地方不同。預約 1 對 1 財務諮詢，一起把收入、支出和現金流排清楚。"
+  }
+ },
+ {
+  "date": "2026-12-16",
+  "weekday": "三",
+  "region": "台灣",
+  "title": "央行明天理監事會 市場估升息半碼",
+  "one": "央行 12 月 17 日召開今年最後一次理監事會，金融業問卷有 63.6% 預期升息半碼（重貼現率 2% → 2.125%）；以 1,000 萬元、30 年房貸試算，若房貸利率跟著升半碼，每月約多繳 640～650 元、一年約 7,700～7,800 元。",
+  "image": "images/news/2026-12-16.jpg",
+  "sources": [
+   {
+    "name": "中央社",
+    "url": "https://www.cna.com.tw/news/afe/202612130032.aspx"
+   },
+   {
+    "name": "中央社（CPI）",
+    "url": "https://www.cna.com.tw/news/afe/202612080251.aspx"
+   },
+   {
+    "name": "數位時代",
+    "url": "https://www.bnext.com.tw/article/93500/taiwan-central-bank-rate-hike-mortgage-youth-loan-202612"
+   },
+   {
+    "name": "今周刊",
+    "url": "https://www.businesstoday.com.tw/article/category/183017/post/202612140027/"
+   },
+   {
+    "name": "聯合新聞網",
+    "url": "https://house.udn.com/house/story/123589/9938046"
+   }
+  ],
+  "cta": {
+   "type": "house",
+   "title": "利率可能調整，你的房貸怎麼算？",
+   "text": "房貸利率多久調一次、跟著哪個指標走，每份契約不一樣。用試算工具看看自己的房貸與每月現金流，先了解月付變動時的負擔。"
+  }
+ },
+ {
   "date": "2026-12-15",
   "weekday": "二",
   "region": "台灣",
