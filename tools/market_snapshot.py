@@ -70,6 +70,17 @@ def num(s):
     return float(s.replace(",", ""))
 
 
+def sector_pct(row):
+    """類股漲跌幅。漲跌太小時證交所會填「--」（2026-12-24 航運只跌 0.01 點），改用收盤和漲跌點數自己算。"""
+    try:
+        return float(row[4])
+    except ValueError:
+        close, pts = num(row[1]), num(re.sub(r"<[^>]*>", "", row[3]))
+        if "-" in re.sub(r"<[^>]*>", "", row[2]):
+            pts = -pts
+        return round(pts / (close - pts) * 100, 2) + 0.0  # +0.0：避免寫出 -0.0
+
+
 def twse(old):
     """證交所盤後資料（收盤後才有）：漲跌家數、三大法人、類股指數。從今天往前找最近一個交易日。"""
     today = datetime.datetime.now(TPE).date()
@@ -100,7 +111,7 @@ def twse(old):
                 else:
                     j = get(f"https://www.twse.com.tw/exchangeReport/MI_INDEX?response=json&date={ymd}&type=IND")
                     rows = [row for t in j.get("tables", []) if t for row in t.get("data", [])]
-                    items = [[SECTORS[row[0][:-3]], float(row[4])] for row in rows
+                    items = [[SECTORS[row[0][:-3]], sector_pct(row)] for row in rows
                              if row[0].endswith("類指數") and row[0][:-3] in SECTORS]
                     if not items:
                         continue
